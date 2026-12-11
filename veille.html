@@ -7,24 +7,64 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Sciham MAFOUANA</h1>
-  <nav>
-    <a href="index.html">Accueil</a>
-    <a href="projets.html">Epreuve E5</a>
-    <a href="epreuves.html">Epreuve E6</a>
-    <a href="stime.html">Entreprise</a>
-    <a href="veille.html" class="active">Veille Technologique</a>
-  </nav>
-</header>
+
+<nav class="navbar">
+  <a href="index.html" class="logo">Sciham MAFOUANA <span>SIO SISR</span></a>
+  <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Epreuve E5</a></li>
+    <li><a href="epreuves.html">Epreuve E6</a></li>
+    <li><a href="entreprise.html">Entreprise</a></li>
+    <li><a href="veille.html">Veille Technologique</a></li>
+  </ul>
+</nav>
 
 <main>
   <section>
-    <h2>Ma veille technologique</h2>
-    <p class="todo">Sujets de veille à venir.</p>
+    <h2 class="section-title reveal">La Veille Technologique</h2>
+    <p class="section-sub reveal">Rester informé des évolutions de l'informatique</p>
+    <div class="grid-2">
+      <div class="glass reveal">
+        <h3>❓ Qu'est-ce qu'une veille technologique ?</h3>
+        <p>La veille technologique regroupe l'ensemble des moyens mis en œuvre pour collecter, analyser et diffuser des informations techniques. Elle permet de rester en alerte face aux évolutions scientifiques et techniques et d'anticiper les changements qui touchent les systèmes d'information.</p>
+      </div>
+      <div class="glass placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>🔎 Mes outils de veille</h3>
+        <p>Les sources que tu utilises (sites, newsletters, réseaux…) et le temps que tu y consacres.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title reveal">Mes thématiques</h2>
+    <p class="section-sub reveal">Les sujets que je suis</p>
+    <div class="grid-3">
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Thématique 1</h3>
+        <p>Sujet suivi et courte explication.</p>
+      </div>
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Thématique 2</h3>
+        <p>Sujet suivi et courte explication.</p>
+      </div>
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Thématique 3</h3>
+        <p>Sujet suivi et courte explication.</p>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer>© Sciham MAFOUANA - Portfolio BTS SIO SISR</footer>
+<footer>
+  <p>© Sciham MAFOUANA - Portfolio BTS SIO SISR</p>
+  <p><span class="year">2026</span> Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

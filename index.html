@@ -7,86 +7,153 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Sciham MAFOUANA</h1>
-  <nav>
-    <a href="index.html" class="active">Accueil</a>
-    <a href="projets.html">Epreuve E5</a>
-    <a href="epreuves.html">Epreuve E6</a>
-    <a href="stime.html">Entreprise</a>
-    <a href="veille.html">Veille Technologique</a>
-  </nav>
-</header>
+
+<nav class="navbar">
+  <a href="#accueil" class="logo">Sciham MAFOUANA <span>SIO SISR</span></a>
+  <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Epreuve E5</a></li>
+    <li><a href="epreuves.html">Epreuve E6</a></li>
+    <li><a href="entreprise.html">Entreprise</a></li>
+    <li><a href="veille.html">Veille Technologique</a></li>
+  </ul>
+</nav>
 
 <main>
-  <section class="hero">
-    <img class="photo" src="photo.png" alt="Photo de Sciham MAFOUANA">
-    <h2 style="border:none">Sciham MAFOUANA</h2>
-    <p>Étudiant en BTS SIO option SISR</p>
-    <p>Alternant Administrateur Systèmes et SAP chez STIME</p>
-    <a class="btn" href="cv.pdf">Télécharger mon CV</a>
+
+  <!-- ===== Accueil ===== -->
+  <section id="accueil" class="hero glass reveal">
+    <div>
+      <h1>Sciham<br>MAFOUANA</h1>
+      <p class="role">Étudiant en BTS SIO SISR</p>
+      <p class="company">Alternant chez <strong>STIME – Groupement Les Mousquetaires</strong></p>
+      <p class="job">Administrateur Systèmes et SAP</p>
+      <div class="btn-row">
+        <a href="#profil" class="btn">Profil</a>
+        <a href="#certifications" class="btn">Certification</a>
+        <a href="#contact" class="btn">Contacter</a>
+      </div>
+    </div>
+    <!-- Pour mettre ta photo : remplace le <div> ci-dessous par
+         <img src="photo.jpg" alt="Sciham MAFOUANA" class="avatar"> -->
+    <div class="avatar" aria-label="Initiales SM">SM</div>
   </section>
 
+  <!-- ===== Profil ===== -->
   <section id="profil">
-    <h2>Mon Profil</h2>
-    <p>Actuellement étudiant en deuxième année de <strong>BTS SIO</strong> option <strong>SISR</strong> à l'école IRIS à Paris. Fort attrait pour l'<strong>informatique</strong>, le <strong>développement</strong> et les <strong>infrastructures réseaux</strong>.</p>
-    <p><strong>Rigoureux</strong>, <strong>autonome</strong> et <strong>curieux</strong>, je suis actuellement en alternance pour mettre en pratique mes compétences et mes qualités.</p>
-    <p>Mon expérience d'alternance m'a permis de renforcer mon sens de l'organisation et du travail d'équipe.</p>
-  </section>
+    <h2 class="section-title reveal">Mon Profil</h2>
+    <p class="section-sub reveal">Qui je suis, mon parcours et mes expériences</p>
 
-  <section id="formation">
-    <h2>Formation &amp; Diplômes</h2>
-    <h3>BTS SIO option SISR – IRIS Paris</h3>
-    <p class="date">Deuxième année</p>
-    <h3>Baccalauréat général, option Mathématiques et NSI</h3>
-    <p class="date">Septembre 2024 – Juillet 2025</p>
-    <h3>Brevet National</h3>
-    <p class="date">Septembre 2020 – Juillet 2021</p>
-  </section>
+    <div class="grid-2">
+      <div class="glass reveal">
+        <h3>👤 À propos de moi</h3>
+        <p>Actuellement étudiant en deuxième année de <strong>BTS SIO option SISR</strong> à l'école IRIS à Paris. Fort attrait pour l'<strong>informatique</strong>, le <strong>développement</strong> et les <strong>infrastructures réseaux</strong>.</p>
+        <p><strong>Rigoureux</strong>, <strong>autonome</strong> et <strong>curieux</strong>, je suis actuellement en alternance, ce qui me permet de mettre en pratique mes compétences et mes qualités.</p>
+        <p>Mon expérience d'alternance m'a permis de renforcer mon sens de l'organisation et du travail d'équipe.</p>
 
-  <section id="experience">
-    <h2>Expériences Pro</h2>
-    <h3>Alternant Administrateur Systèmes et SAP – STIME</h3>
-    <p class="date">Septembre 2026 – Aujourd'hui (Alternance)</p>
-    <ul>
-      <li>Administration et supervision des environnements SAP via Dynatrace.</li>
-      <li>Gestion des incidents, des comptes utilisateurs et des habilitations SAP.</li>
-      <li>Maintien en condition opérationnelle, renouvellement des certificats SSL et suivi des performances.</li>
-    </ul>
-    <h3>Stagiaire Administration Systèmes et SAP – STIME</h3>
-    <p class="date">1er juin – 3 juillet 2026 (5 semaines)</p>
-    <ul>
-      <li>Participation à la gestion des rôles et des habilitations SAP.</li>
-      <li>Découverte de SAP BTP et suivi du projet de migration cloud SAP RISE sur Azure.</li>
-      <li>Rédaction de documentation technique sur Confluence pour l'intégration des nouveaux développeurs.</li>
-    </ul>
-  </section>
+        <h3 style="margin-top:28px">🎓 Formation &amp; Diplômes</h3>
+        <ul class="clean">
+          <li><strong>BTS SIO option SISR</strong> (2025 – Aujourd'hui) – IRIS Paris</li>
+          <li><strong>Baccalauréat général</strong> – spécialités Mathématiques et NSI (2025)</li>
+          <li><strong>Diplôme National du Brevet</strong> (2021)</li>
+        </ul>
+      </div>
 
-  <section id="interets">
-    <h2>Mes centres d'intérêt</h2>
-    <div class="tags">
-      <span>Sport (esprit d'équipe)</span>
-      <span>Voyage (ouverture d'esprit)</span>
-      <span>Cuisine (précision)</span>
-      <span>Lecture (concentration)</span>
+      <div class="glass reveal">
+        <h3>💼 Expériences Pro</h3>
+        <div class="timeline-item">
+          <h4>Alternant Administrateur Systèmes et SAP – STIME</h4>
+          <p class="date">Septembre 2026 – Aujourd'hui (Alternance)</p>
+          <ul>
+            <li>Administration et supervision des environnements SAP via Dynatrace</li>
+            <li>Gestion des incidents, des comptes utilisateurs et des habilitations SAP</li>
+            <li>Maintien en condition opérationnelle, renouvellement des certificats SSL et suivi des performances</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <h4>Stagiaire Administration Systèmes et SAP – STIME</h4>
+          <p class="date">1er juin – 3 juillet 2026 (Stage, 5 semaines)</p>
+          <ul>
+            <li>Participation à la gestion des rôles et des habilitations SAP</li>
+            <li>Découverte de SAP BTP et suivi du projet de migration cloud SAP RISE sur Azure</li>
+            <li>Rédaction de documentation technique sur Confluence pour l'intégration des nouveaux développeurs</li>
+          </ul>
+        </div>
+        <!-- Pour activer le bouton : ajoute ton CV (cv.pdf) dans ce dossier -->
+        <a href="cv.pdf" class="btn solid" download>Télécharger mon CV</a>
+      </div>
     </div>
   </section>
 
-  <section id="certifications">
-    <h2>Mes Certifications</h2>
-    <p class="todo">À compléter : nom, organisme et date de chaque certification.</p>
+  <!-- ===== Centres d'intérêt ===== -->
+  <section>
+    <h2 class="section-title reveal">Mes centres d'intérêt</h2>
+    <p class="section-sub reveal">Ce qui m'anime en dehors de l'informatique</p>
+    <div class="interests">
+      <div class="card interest reveal"><div class="icon">⚽</div><h4>Sport</h4><small>Esprit d'équipe</small></div>
+      <div class="card interest reveal"><div class="icon">✈️</div><h4>Voyage</h4><small>Ouverture d'esprit</small></div>
+      <div class="card interest reveal"><div class="icon">🍳</div><h4>Cuisine</h4><small>Précision</small></div>
+      <div class="card interest reveal"><div class="icon">📚</div><h4>Lecture</h4><small>Concentration</small></div>
+    </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>N'hésitez pas à me contacter pour discuter de projets, d'opportunités ou d'alternance.</p>
-    <p><strong>Email :</strong> <a href="mailto:sciham.mafouana@gmail.com">sciham.mafouana@gmail.com</a></p>
-    <p><strong>Téléphone :</strong> +33 6 69 21 28 68</p>
+  <!-- ===== Certifications ===== -->
+  <section id="certifications">
+    <h2 class="section-title reveal">Mes Certifications</h2>
+    <p class="section-sub reveal">Retrouvez ici mes certifications.</p>
+    <div class="grid-2">
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Certification 1</h3>
+        <p>Nom de la certification, organisme et date.</p>
+      </div>
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Certification 2</h3>
+        <p>Nom de la certification, organisme et date.</p>
+      </div>
+    </div>
   </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <h2 class="section-title reveal">Contact</h2>
+    <p class="section-sub reveal">Restons en contact</p>
+    <div class="grid-2">
+      <div class="glass contact-info reveal">
+        <h3>Discutons ensemble</h3>
+        <p>N'hésitez pas à me contacter pour discuter de projets, d'opportunités ou simplement échanger autour des technologies.</p>
+        <div class="item">
+          <div class="icon">✉️</div>
+          <div><small>Email</small><a href="mailto:sciham.mafouana@gmail.com">sciham.mafouana@gmail.com</a></div>
+        </div>
+        <div class="item">
+          <div class="icon">📞</div>
+          <div><small>Téléphone</small><a href="tel:+33669212868">+33 6 69 21 28 68</a></div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="glass reveal">
+        <h3>Envoyer un message</h3>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="votre@email.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Votre message…" required></textarea>
+        <button type="submit" class="btn solid">Envoyer le message</button>
+      </form>
+    </div>
+  </section>
+
 </main>
 
 <footer>
-  © Sciham MAFOUANA - Portfolio BTS SIO SISR<br>2026 Tous droits réservés.
+  <p>© Sciham MAFOUANA - Portfolio BTS SIO SISR</p>
+  <p><span class="year">2026</span> Tous droits réservés.</p>
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>

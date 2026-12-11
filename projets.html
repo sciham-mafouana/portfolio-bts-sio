@@ -3,28 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Epreuve E5 - Sciham MAFOUANA</title>
+  <title>Épreuve E5 - Sciham MAFOUANA</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Sciham MAFOUANA</h1>
-  <nav>
-    <a href="index.html">Accueil</a>
-    <a href="projets.html" class="active">Epreuve E5</a>
-    <a href="epreuves.html">Epreuve E6</a>
-    <a href="stime.html">Entreprise</a>
-    <a href="veille.html">Veille Technologique</a>
-  </nav>
-</header>
+
+<nav class="navbar">
+  <a href="index.html" class="logo">Sciham MAFOUANA <span>SIO SISR</span></a>
+  <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Epreuve E5</a></li>
+    <li><a href="epreuves.html">Epreuve E6</a></li>
+    <li><a href="entreprise.html">Entreprise</a></li>
+    <li><a href="veille.html">Veille Technologique</a></li>
+  </ul>
+</nav>
 
 <main>
   <section>
-    <h2>Epreuve E5 – Conception et développement de solutions applicatives</h2>
-    <p class="todo">Projets à venir.</p>
+    <h2 class="section-title reveal">Épreuve E5</h2>
+    <p class="section-sub reveal">Support et mise à disposition de services informatiques</p>
+    <div class="glass reveal">
+      <p>L'épreuve E5 vise à évaluer la capacité du candidat à répondre aux besoins d'une organisation en concevant, déployant et maintenant des solutions d'infrastructure réseau et système.</p>
+      <p>Elle se déroule sous la forme d'une présentation orale s'appuyant sur un dossier technique. Le jury évalue la maîtrise des compétences du référentiel SISR à travers les réalisations présentées dans le <strong>Tableau de Synthèse</strong>.</p>
+      <div class="btn-row">
+        <!-- Ajoute ton tableau de synthèse (tableau-synthese.pdf) dans ce dossier -->
+        <a href="tableau-synthese.pdf" class="btn solid" target="_blank">Télécharger mon Tableau de Synthèse (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title reveal">Réalisations en cours de formation</h2>
+    <p class="section-sub reveal">Mes travaux pratiques et projets</p>
+    <div class="grid-3">
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Réalisation 1</h3>
+        <p>Titre, contexte, technologies utilisées et résultat.</p>
+      </div>
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Réalisation 2</h3>
+        <p>Titre, contexte, technologies utilisées et résultat.</p>
+      </div>
+      <div class="card placeholder reveal">
+        <span class="badge">À compléter</span>
+        <h3>Réalisation 3</h3>
+        <p>Titre, contexte, technologies utilisées et résultat.</p>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer>© Sciham MAFOUANA - Portfolio BTS SIO SISR</footer>
+<footer>
+  <p>© Sciham MAFOUANA - Portfolio BTS SIO SISR</p>
+  <p><span class="year">2026</span> Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
