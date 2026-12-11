@@ -1,8 +1,8 @@
-﻿# Portfolio BTS SIO – Option SISR
+# Portfolio BTS SIO – Option SISR
 
 Portfolio de **Sciham MAFOUANA**, étudiant en 2e année de BTS SIO option SISR à l'école IRIS Paris, alternant Administrateur Systèmes et SAP à la STIME (Groupement Les Mousquetaires).
 
-🌐 **Site en ligne : https://schh93.github.io/portfolio-bts-sio/**
+🌐 **Site en ligne : https://sciham-mafouana.github.io/portfolio-bts-sio/**
 
 ## Pages
 - `index.html` – Accueil, profil, expériences, centres d'intérêt, certifications, contact
