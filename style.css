@@ -110,6 +110,14 @@ p + p { margin-top: 12px; }
 }
 .card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22); }
 .card .icon { font-size: 2rem; margin-bottom: 10px; }
+.card.project { display: flex; flex-direction: column; }
+.card.project h3 { margin-bottom: 10px; }
+.card.project > p { font-size: 0.94rem; color: var(--text-soft); }
+.card.project .btn-row { margin-top: auto; padding-top: 20px; }
+.kicker {
+  font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+  color: #bfdbfe; margin-bottom: 4px;
+}
 
 ul.clean { list-style: none; }
 ul.clean li { padding: 6px 0; }

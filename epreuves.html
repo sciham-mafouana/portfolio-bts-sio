@@ -26,32 +26,55 @@
     <p class="section-sub reveal">Administration des systèmes et des réseaux</p>
     <div class="glass reveal">
       <p>L'épreuve E6 du BTS SIO SISR évalue la capacité à concevoir, déployer et administrer une infrastructure réseau complète, à partir d'un cahier des charges présentant le contexte d'une organisation.</p>
+      <p>Mes réalisations se déroulent dans le contexte de <strong>StadiumCompany</strong> : l'entreprise a besoin de services réseau fiables (annuaire, résolution de noms, adressage automatique) qui continuent de fonctionner même quand un serveur tombe en panne. Chaque service est donc déployé en <strong>haute disponibilité</strong> et testé par une simulation de panne.</p>
       <h3 style="margin-top:22px">🎯 Objectifs de l'épreuve</h3>
       <ul class="clean">
         <li><strong>Conception</strong> : analyse des besoins et choix d'architecture</li>
-        <li><strong>Mise en œuvre</strong> : déploiement des services systèmes et des équipements réseau</li>
-        <li><strong>Exploitation</strong> : supervision et gestion du parc informatique</li>
+        <li><strong>Mise en œuvre</strong> : déploiement des services systèmes et réseau sous Windows Server 2022 et Debian 11</li>
+        <li><strong>Exploitation</strong> : tests de panne, diagnostic et résolution d'incidents</li>
       </ul>
-      <div class="btn-row">
-        <!-- Ajoute ton cahier des charges (cahier-des-charges.pdf) dans ce dossier -->
-        <a href="cahier-des-charges.pdf" class="btn solid" target="_blank">Télécharger le cahier des charges</a>
-      </div>
     </div>
   </section>
 
   <section>
     <h2 class="section-title reveal">Les réalisations en cours de formation</h2>
-    <p class="section-sub reveal">Développées à partir du cahier des charges</p>
-    <div class="grid-2">
-      <div class="card placeholder reveal">
-        <span class="badge">À compléter</span>
-        <h3>Réalisation n°1</h3>
-        <p>Titre, contexte, technologies utilisées et résultat.</p>
+    <p class="section-sub reveal">Contexte StadiumCompany – environnement virtualisé sous VMware</p>
+    <div class="grid-3">
+      <div class="card project reveal">
+        <div class="icon">🏢</div>
+        <p class="kicker">Réalisation n°1</p>
+        <h3>Infrastructure Active Directory / DNS redondante</h3>
+        <p>Création du domaine <strong>stadiumcompany.com</strong> avec trois contrôleurs de domaine (Hermes, Neptune1, Neptune2) qui répliquent l'annuaire et le DNS. Test de panne : le contrôleur principal éteint, le domaine continue de fonctionner. Jonction de trois postes Windows 10 au domaine.</p>
+        <div class="tags">
+          <span class="tag">Windows Server 2022</span><span class="tag">AD DS</span><span class="tag">DNS</span><span class="tag">PowerShell</span><span class="tag">Réplication</span>
+        </div>
+        <div class="btn-row">
+          <a href="docs/CR_Infrastructure_AD_DNS_redondante.pdf" class="btn" target="_blank">Voir le compte rendu →</a>
+        </div>
       </div>
-      <div class="card placeholder reveal">
-        <span class="badge">À compléter</span>
-        <h3>Réalisation n°2</h3>
-        <p>Titre, contexte, technologies utilisées et résultat.</p>
+      <div class="card project reveal">
+        <div class="icon">🐧</div>
+        <p class="kicker">Réalisation n°2</p>
+        <h3>Service DHCP en haute disponibilité sous Linux</h3>
+        <p>Deux serveurs Debian 11 (Kratos1 et Kratos2) configurés en <strong>failover</strong> : ils se partagent la plage 172.20.0.100 à .199 et se synchronisent en permanence. Test de panne : Kratos1 éteint, les postes clients obtiennent toujours leur adresse par Kratos2.</p>
+        <div class="tags">
+          <span class="tag">Debian 11</span><span class="tag">isc-dhcp-server</span><span class="tag">Failover</span><span class="tag">Preseed</span>
+        </div>
+        <div class="btn-row">
+          <a href="docs/CR_Service_DHCP_haute_disponibilite_Linux.pdf" class="btn" target="_blank">Voir le compte rendu →</a>
+        </div>
+      </div>
+      <div class="card project reveal">
+        <div class="icon">🌐</div>
+        <p class="kicker">Réalisation n°3</p>
+        <h3>DNS primaire / secondaire sous Windows Server</h3>
+        <p>Serveur DNS primaire (Ares) avec zones de recherche directe et inversée <strong>bts.local</strong>, et serveur secondaire (Aphrodite) alimenté par un transfert de zone sécurisé. Résolution testée dans les deux sens sur les deux serveurs.</p>
+        <div class="tags">
+          <span class="tag">Windows Server 2022</span><span class="tag">DNS</span><span class="tag">Transfert de zone</span><span class="tag">nslookup</span>
+        </div>
+        <div class="btn-row">
+          <a href="docs/CR_DNS_primaire_secondaire_Windows_Server.pdf" class="btn" target="_blank">Voir le compte rendu →</a>
+        </div>
       </div>
     </div>
   </section>
