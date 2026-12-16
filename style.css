@@ -114,6 +114,10 @@ p + p { margin-top: 12px; }
 .card.project h3 { margin-bottom: 10px; }
 .card.project > p { font-size: 0.94rem; color: var(--text-soft); }
 .card.project .btn-row { margin-top: auto; padding-top: 20px; }
+.pdf-viewer {
+  width: 100%; height: 80vh; min-height: 520px; border: 0; border-radius: 12px; background: #fff;
+}
+@media (max-width: 700px) { .pdf-viewer { height: 60vh; min-height: 380px; } }
 .kicker {
   font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
   color: #bfdbfe; margin-bottom: 4px;
